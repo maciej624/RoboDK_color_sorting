@@ -18,9 +18,3 @@ The system uses a standard laptop webcam to detect the color of an object (Red, 
 * **Libraries:** * `opencv-python` (Vision)
   * `numpy` (Array operations & color masking)
   * `robodk` (Robot API)
-
-## 🚀 How to Run
-1. Clone this repository to your local machine.
-2. Install the required Python libraries:
-   ```bash
-   pip install robodk opencv-python numpy
