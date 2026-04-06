@@ -61,7 +61,7 @@ def wykryj_kolor(obraz):
             
     return None
 
-print("Program uruchomiony! Pokaz kolor do kamery.")
+print("Pokaz kolor")
 
 while True:
     ok, klatka = kamerka.read()
@@ -97,9 +97,6 @@ while True:
         
         robot.MoveJ(home)
         
-        print("Zrobione! Masz 3 sekundy na podstawienie nowego klocka...")
-        time.sleep(3)
-        print("Czekam na nowy kolor...")
-
+        time.sleep(2)
 kamerka.release()
 cv2.destroyAllWindows()
